@@ -9,5 +9,5 @@
 ## 安装
 
 1. 解压 `Nagisa_r17_1.zip`。
-2. 将整个 `Nagisa_r17_1` 文件夹放入 VTube Studio 的 `Live2DModels` 目录。
+2. 将解压出的 `Nagisa vts` 文件夹整体放入 VTube Studio 的 `Live2DModels` 目录。
 3. 在模型列表中选择 **Nagisa**。
